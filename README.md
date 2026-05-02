@@ -1,16 +1,78 @@
-# React + Vite
+# 🍹 GSAP Cocktail Site 🍸
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **GSAP Cocktail Site**! A beautifully animated, highly interactive, and responsive single-page web application designed to showcase a vibrant cocktail bar experience.
 
-Currently, two official plugins are available:
+It leverages modern web technologies to deliver buttery-smooth scroll animations, dynamic text reveals, and a stunning user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **Smooth Animations:** Powered by GSAP `ScrollTrigger` and `SplitText` for beautiful, immersive scroll experiences.
+- **Modern UI:** Designed and styled elegantly using Tailwind CSS v4.
+- **Lightning Fast:** Bootstrapped with Vite and React 19 for instantaneous Hot Module Replacement (HMR) and highly optimized production builds.
+- **Fully Responsive:** Carefully crafted to look perfect on mobile, tablet, and desktop devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- ⚛️ **React** (v19) - A JavaScript library for building stunning user interfaces.
+- ⚡ **Vite** - Next-generation frontend tooling for speed.
+- 🎨 **Tailwind CSS** (v4) - A utility-first CSS framework for rapid UI development.
+- 🟢 **GSAP** - Professional-grade JavaScript animation for the modern web.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Getting Started
+
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing.
+
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation & Setup
+
+1. **Clone the repository** (if applicable) and navigate into the project directory:
+   ```bash
+   git clone <repository-url>
+   cd gsap-cocktail-site
+   ```
+
+2. **Install the dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **View the site**:
+   Open your browser and navigate to the local URL provided by Vite (usually `http://localhost:5173/`) to see the magic!
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/          # Reusable React components
+│   ├── About.jsx        # About the cocktail bar
+│   ├── Art.jsx          # Artistic showcase/gallery
+│   ├── Cocktails.jsx    # Spotlight on featured cocktails
+│   ├── Contact.jsx      # Contact information and form
+│   ├── Hero.jsx         # The eye-catching hero banner
+│   ├── Menu.jsx         # Detailed drinks menu
+│   └── NavBar.jsx       # Application navigation bar
+├── App.jsx              # Main application orchestrating the layout
+├── index.css            # Global styles and Tailwind imports
+└── main.jsx             # React DOM rendering entry point
+```
+
+## 📜 Available Scripts
+
+In the project directory, you can run:
+
+- `npm run dev` - Starts the development server.
+- `npm run build` - Builds the application for production into the `dist` folder.
+- `npm run lint` - Lints the codebase with ESLint to ensure code quality.
+- `npm run preview` - Bootstraps a local server to preview the production build.
+
+---
+
+*Crafted with 💖 and lots of 🍹 for the perfect animated experience.*
